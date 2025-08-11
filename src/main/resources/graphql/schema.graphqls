@@ -1,0 +1,20 @@
+type Query{
+    getAllEmployees: [Employee],
+    getEmployeeById(id: Int!): Employee,
+}
+
+
+type Mutation {
+
+    addEmployee(name: String!, department: String!, designation: String!,email: String!): Employee,
+    updateEmployee(id: Int!, name: String!, department: String!, designation: String!,email: String!): Employee,
+    deleteEmployee(id: Int!): Boolean
+}
+
+type Employee {
+    id: Int!
+    name: String!
+    department: String!
+    designation: String!
+    email: String!
+}
